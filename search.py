@@ -1,0 +1,77 @@
+"""Depth-limited Minimax without pruning."""
+
+from dataclasses import dataclass
+
+from connect_four import MAX, MIN, has_won, is_draw, successor_states
+
+WIN_SCORE = 1_000_000
+
+
+@dataclass
+class SearchStats:
+    nodes_visited: int = 0
+    nodes_expanded: int = 0
+
+
+@dataclass
+class SearchResult:
+    move: int | None
+    value: int
+    stats: SearchStats
+
+
+def minimax(board, depth, player):
+    """Search from player's turn; all values use MAX's perspective.
+
+    depth counts remaining individual moves.
+    Expanded nodes generate children; visited nodes include leaves.
+    Ties retain the first move in the engine's fixed MOVE_ORDER.
+    """
+    if isinstance(depth, bool) or not isinstance(depth, int) or depth < 0:
+        raise ValueError("Depth must be a nonnegative integer.")
+
+    if isinstance(player, bool) or player not in (MAX, MIN):
+        raise ValueError("Player must be MAX or MIN.")
+
+    stats = SearchStats()
+
+    def search(position, remaining, current_player):
+        stats.nodes_visited += 1
+
+        # Check terminal outcomes before the depth limit.
+        if has_won(position, MAX):
+            return None, WIN_SCORE
+
+        if has_won(position, MIN):
+            return None, -WIN_SCORE
+
+        if is_draw(position):
+            return None, 0
+
+        if remaining == 0:
+            # Neutral placeholder until we add heuristic functions.
+            return None, 0
+
+        stats.nodes_expanded += 1
+        best_move = None
+        best_value = float("-inf") if current_player == MAX else float("inf")
+        next_player = MIN if current_player == MAX else MAX
+
+        for column, child in successor_states(position, current_player):
+            _, value = search(child, remaining - 1, next_player)
+
+            improves = (
+                value > best_value
+                if current_player == MAX
+                else value < best_value
+            )
+
+            # Strict comparison preserves the first move on ties.
+            if improves:
+                best_move = column
+                best_value = value
+
+        return best_move, best_value
+
+    move, value = search(board, depth, player)
+    return SearchResult(move, value, stats)
