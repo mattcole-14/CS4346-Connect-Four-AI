@@ -1,0 +1,51 @@
+test_empty_board_move_order (test_connect_four.MoveTests.test_empty_board_move_order) ... ok
+test_gravity_and_full_column (test_connect_four.MoveTests.test_gravity_and_full_column) ... ok
+test_invalid_columns_leave_board_unchanged (test_connect_four.MoveTests.test_invalid_columns_leave_board_unchanged) ... ok
+test_invalid_player_leaves_board_unchanged (test_connect_four.MoveTests.test_invalid_player_leaves_board_unchanged) ... ok
+test_successors_skip_full_column (test_connect_four.MoveTests.test_successors_skip_full_column) ... ok
+test_copy_is_independent (test_connect_four.StateTests.test_copy_is_independent) ... ok
+test_empty_board_is_not_terminal (test_connect_four.StateTests.test_empty_board_is_not_terminal) ... ok
+test_full_board_draw (test_connect_four.StateTests.test_full_board_draw) ... ok
+test_successors_are_independent_and_ordered (test_connect_four.StateTests.test_successors_are_independent_and_ordered) ... ok
+test_terminal_board_has_no_successors (test_connect_four.StateTests.test_terminal_board_has_no_successors) ... ok
+test_winning_board_is_not_draw (test_connect_four.StateTests.test_winning_board_is_not_draw) ... ok
+test_diagonal_upward_left (test_connect_four.WinDetectionTests.test_diagonal_upward_left) ... ok
+test_diagonal_upward_right (test_connect_four.WinDetectionTests.test_diagonal_upward_right) ... ok
+test_empty_board_has_no_winner (test_connect_four.WinDetectionTests.test_empty_board_has_no_winner) ... ok
+test_horizontal_win (test_connect_four.WinDetectionTests.test_horizontal_win) ... ok
+test_separated_pieces_are_not_a_win (test_connect_four.WinDetectionTests.test_separated_pieces_are_not_a_win) ... ok
+test_three_pieces_are_not_a_win (test_connect_four.WinDetectionTests.test_three_pieces_are_not_a_win) ... ok
+test_vertical_win_for_min (test_connect_four.WinDetectionTests.test_vertical_win_for_min) ... ok
+test_depth_zero_does_not_expand (test_search.MinimaxTests.test_depth_zero_does_not_expand) ... ok
+test_deterministic_ties_for_both_players (test_search.MinimaxTests.test_deterministic_ties_for_both_players) ... ok
+test_invalid_depth_rejected (test_search.MinimaxTests.test_invalid_depth_rejected) ... ok
+test_invalid_player_rejected (test_search.MinimaxTests.test_invalid_player_rejected) ... ok
+test_max_blocks_loss_at_depth_two (test_search.MinimaxTests.test_max_blocks_loss_at_depth_two) ... ok
+test_max_immediate_win (test_search.MinimaxTests.test_max_immediate_win) ... ok
+test_min_blocks_loss_at_depth_two (test_search.MinimaxTests.test_min_blocks_loss_at_depth_two) ... ok
+test_min_immediate_win (test_search.MinimaxTests.test_min_immediate_win) ... ok
+test_node_counts_and_reset (test_search.MinimaxTests.test_node_counts_and_reset) ... ok
+test_search_preserves_original_board (test_search.MinimaxTests.test_search_preserves_original_board) ... ok
+test_selected_move_is_legal_with_full_column (test_search.MinimaxTests.test_selected_move_is_legal_with_full_column) ... ok
+test_terminal_draw (test_search.MinimaxTests.test_terminal_draw) ... ok
+test_terminal_win_and_loss_even_at_depth_zero (test_search.MinimaxTests.test_terminal_win_and_loss_even_at_depth_zero) ... ok
+test_center_control_exact_weights (test_heuristics.HeuristicTests.test_center_control_exact_weights) ... ok
+test_color_swap_negates_score (test_heuristics.HeuristicTests.test_color_swap_negates_score) ... ok
+test_empty_board_scores_zero (test_heuristics.HeuristicTests.test_empty_board_scores_zero) ... ok
+test_evaluation_does_not_mutate_board (test_heuristics.HeuristicTests.test_evaluation_does_not_mutate_board) ... ok
+test_heuristics_differ (test_heuristics.HeuristicTests.test_heuristics_differ) ... ok
+test_min_threats_are_penalized (test_heuristics.HeuristicTests.test_min_threats_are_penalized) ... ok
+test_mixed_windows_are_not_open (test_heuristics.HeuristicTests.test_mixed_windows_are_not_open) ... ok
+test_open_three_and_immediate_win_weights (test_heuristics.HeuristicTests.test_open_three_and_immediate_win_weights) ... ok
+test_open_two_exact_weights (test_heuristics.HeuristicTests.test_open_two_exact_weights) ... ok
+test_search_uses_evaluator_at_depth_limit (test_heuristics.HeuristicTests.test_search_uses_evaluator_at_depth_limit) ... ok
+test_search_with_each_heuristic_finds_win (test_heuristics.HeuristicTests.test_search_with_each_heuristic_finds_win) ... ok
+test_single_edge_piece_scores_zero (test_heuristics.HeuristicTests.test_single_edge_piece_scores_zero) ... ok
+test_terminal_scores_bypass_evaluator (test_heuristics.HeuristicTests.test_terminal_scores_bypass_evaluator) ... ok
+test_three_is_more_valuable_than_two (test_heuristics.HeuristicTests.test_three_is_more_valuable_than_two) ... ok
+test_window_geometry (test_heuristics.HeuristicTests.test_window_geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.022s
+
+OK

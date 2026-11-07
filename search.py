@@ -19,8 +19,11 @@ class SearchResult:
     value: int
     stats: SearchStats
 
+def neutral_evaluation(board):
+    """Preserve the original baseline when no evaluator is supplied."""
+    return 0
 
-def minimax(board, depth, player):
+def minimax(board, depth, player, evaluate=neutral_evaluation):
     """Search from player's turn; all values use MAX's perspective.
 
     depth counts remaining individual moves.
@@ -49,8 +52,7 @@ def minimax(board, depth, player):
             return None, 0
 
         if remaining == 0:
-            # Neutral placeholder until we add heuristic functions.
-            return None, 0
+            return None, evaluate(position)
 
         stats.nodes_expanded += 1
         best_move = None
