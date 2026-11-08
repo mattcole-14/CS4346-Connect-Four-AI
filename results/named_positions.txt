@@ -1,0 +1,84 @@
+================================================================
+Immediate win
+Player to move: MAX (X)
+Expected action: MAX wins vertically by dropping in column 5.
+Expected column: 5
+Move history (displayed columns): 5 1 5 2 5 1
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . X . . |
+| O . . . X . . |
+| O O . . X . . |
+  1 2 3 4 5 6 7
+
+================================================================
+Immediate block
+Player to move: MAX (X)
+Expected action: MAX must block MIN's vertical win in column 1.
+Expected column: 1
+Move history (displayed columns): 7 1 7 1 6 1
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| O . . . . . . |
+| O . . . . . X |
+| O . . . . X X |
+  1 2 3 4 5 6 7
+
+================================================================
+Horizontal threat
+Player to move: MIN (O)
+Expected action: MIN must block MAX's horizontal win in column 4.
+Expected column: 4
+Move history (displayed columns): 1 7 2 7 3
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . O |
+| X X X . . . O |
+  1 2 3 4 5 6 7
+
+================================================================
+Vertical threat
+Player to move: MIN (O)
+Expected action: MIN wins vertically by dropping in column 7.
+Expected column: 7
+Move history (displayed columns): 1 7 2 7 1 7 2
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . O |
+| X X . . . . O |
+| X X . . . . O |
+  1 2 3 4 5 6 7
+
+================================================================
+Diagonal threat
+Player to move: MAX (X)
+Expected action: MAX wins with an upward-right diagonal by dropping in column 4.
+Expected column: 4
+Move history (displayed columns): 1 2 2 3 5 3 3 4 5 4 6 4
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . X O . . . |
+| . X O O X . . |
+| X O O O X X . |
+  1 2 3 4 5 6 7
+
+================================================================
+Near-full draw
+Player to move: MIN (O)
+Expected action: MIN fills the only remaining cell in column 5; the game ends in a draw.
+Expected column: 5
+Move history (displayed columns): 7 6 7 6 4 6 2 4 5 2 4 7 1 7 1 2 1 7 2 2 4 4 5 2 6 4 5 6 6 3 3 3 3 5 7 3 3 1 1 1 5
+| O O X O . X X |
+| X O O O X O O |
+| O X X X O X O |
+| X O O X X O O |
+| X O X O X O X |
+| X X O X X O X |
+  1 2 3 4 5 6 7
+
