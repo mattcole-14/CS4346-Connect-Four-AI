@@ -1,0 +1,66 @@
+Controlled Connect Four search experiments
+Status: incomplete until COMPLETE appears at the end
+Source SHA-256: 67295b6fe93f7f9c0900886ecd2638c26f6097d35578ed579a39586f0dc36303
+Python: 3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]
+OS: Windows-11-10.0.26200-SP0
+Machine: AMD64
+Processor: AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD
+Timer: perf_counter; resolution=1e-07
+MOVE_ORDER, internal columns: (3, 2, 4, 1, 5, 0, 6)
+selected_move uses 0-6; selected_column uses 1-7.
+action_satisfied means the documented expected column was selected.
+Node counts exclude work performed inside heuristic evaluation.
+Cutoffs count alpha >= beta events, not skipped nodes.
+Each configuration is measured once; times may vary between runs.
+
+position	player_to_move	algorithm	depth	heuristic	selected_move	selected_column	search_value	nodes_expanded	nodes_visited	elapsed_seconds	cutoffs	expected_action	expected_column	action_satisfied
+Immediate win	MAX	Minimax	4	H1	4	5	1000000	307	2150	0.10463669999990088	0	MAX wins vertically by dropping in column 5.	5	True
+Immediate win	MAX	Alpha-beta	4	H1	4	5	1000000	80	214	0.010026200000083918	61	MAX wins vertically by dropping in column 5.	5	True
+Immediate win	MAX	Minimax	4	H2	4	5	1000000	307	2150	0.4271600000001854	0	MAX wins vertically by dropping in column 5.	5	True
+Immediate win	MAX	Alpha-beta	4	H2	4	5	1000000	83	246	0.04518809999990481	61	MAX wins vertically by dropping in column 5.	5	True
+Immediate block	MAX	Minimax	4	H1	0	1	-11	337	2359	0.1155957999999373	0	MAX must block MIN's vertical win in column 1.	1	True
+Immediate block	MAX	Alpha-beta	4	H1	0	1	-11	210	1132	0.05937979999998788	163	MAX must block MIN's vertical win in column 1.	1	True
+Immediate block	MAX	Minimax	4	H2	0	1	-22	337	2359	0.43961369999988165	0	MAX must block MIN's vertical win in column 1.	1	True
+Immediate block	MAX	Alpha-beta	4	H2	0	1	-22	210	1132	0.2217356999999538	163	MAX must block MIN's vertical win in column 1.	1	True
+Horizontal threat	MIN	Minimax	4	H1	3	4	2	347	2430	0.1084803999997348	0	MIN must block MAX's horizontal win in column 4.	4	True
+Horizontal threat	MIN	Alpha-beta	4	H1	3	4	2	38	165	0.008004799999980605	20	MIN must block MAX's horizontal win in column 4.	4	True
+Horizontal threat	MIN	Minimax	4	H2	3	4	4	347	2430	0.5100581000001512	0	MIN must block MAX's horizontal win in column 4.	4	True
+Horizontal threat	MIN	Alpha-beta	4	H2	3	4	4	38	168	0.03335970000034649	20	MIN must block MAX's horizontal win in column 4.	4	True
+Vertical threat	MIN	Minimax	4	H1	6	7	-1000000	307	2150	0.12153420000004189	0	MIN wins vertically by dropping in column 7.	7	True
+Vertical threat	MIN	Alpha-beta	4	H1	6	7	-1000000	307	878	0.050393899999562564	265	MIN wins vertically by dropping in column 7.	7	True
+Vertical threat	MIN	Minimax	4	H2	6	7	-1000000	307	2150	0.502504399999907	0	MIN wins vertically by dropping in column 7.	7	True
+Vertical threat	MIN	Alpha-beta	4	H2	6	7	-1000000	307	955	0.17915170000014768	264	MIN wins vertically by dropping in column 7.	7	True
+Diagonal threat	MAX	Minimax	4	H1	3	4	1000000	247	1729	0.10917620000009265	0	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Diagonal threat	MAX	Alpha-beta	4	H1	3	4	1000000	7	14	0.000715199999831384	6	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Diagonal threat	MAX	Minimax	4	H2	3	4	1000000	247	1729	0.4132076999999299	0	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Diagonal threat	MAX	Alpha-beta	4	H2	3	4	1000000	7	14	0.0009399000000485103	6	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Near-full draw	MIN	Minimax	4	H1	4	5	0	1	2	0.00026130000014745747	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+Near-full draw	MIN	Alpha-beta	4	H1	4	5	0	1	2	0.0004579000001285749	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+Near-full draw	MIN	Minimax	4	H2	4	5	0	1	2	0.000378400000045076	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+Near-full draw	MIN	Alpha-beta	4	H2	4	5	0	1	2	0.0011106000001745997	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+Immediate win	MAX	Minimax	8	H1	3	4	1000000	511788	3558727	214.39983380000012	0	MAX wins vertically by dropping in column 5.	5	False
+Immediate win	MAX	Alpha-beta	8	H1	3	4	1000000	6626	18946	1.1145287000003918	5521	MAX wins vertically by dropping in column 5.	5	False
+Immediate win	MAX	Minimax	8	H2	3	4	1000000	511788	3558727	1002.5368816000005	0	MAX wins vertically by dropping in column 5.	5	False
+Immediate win	MAX	Alpha-beta	8	H2	3	4	1000000	6737	19835	3.6160769999996774	5599	MAX wins vertically by dropping in column 5.	5	False
+Immediate block	MAX	Minimax	8	H1	0	1	-7	566408	3929478	223.88041049999993	0	MAX must block MIN's vertical win in column 1.	1	True
+Immediate block	MAX	Alpha-beta	8	H1	0	1	-7	100543	483459	29.231656199999634	84558	MAX must block MIN's vertical win in column 1.	1	True
+Immediate block	MAX	Minimax	8	H2	0	1	-14	566408	3929478	1338.6775256	0	MAX must block MIN's vertical win in column 1.	1	True
+Immediate block	MAX	Alpha-beta	8	H2	0	1	-14	101024	492625	110.18088689999968	83962	MAX must block MIN's vertical win in column 1.	1	True
+Horizontal threat	MIN	Minimax	8	H1	3	4	13	622537	4350238	227.86225939999986	0	MIN must block MAX's horizontal win in column 4.	4	True
+Horizontal threat	MIN	Alpha-beta	8	H1	3	4	13	5083	17116	0.9843466000002081	3955	MIN must block MAX's horizontal win in column 4.	4	True
+Horizontal threat	MIN	Minimax	8	H2	3	4	24	622537	4350238	9424.094328700001	0	MIN must block MAX's horizontal win in column 4.	4	True
+Horizontal threat	MIN	Alpha-beta	8	H2	3	4	24	6244	23131	5.369176400001379	4746	MIN must block MAX's horizontal win in column 4.	4	True
+Vertical threat	MIN	Minimax	8	H1	6	7	-1000000	508585	3531386	212.455719900001	0	MIN wins vertically by dropping in column 7.	7	True
+Vertical threat	MIN	Alpha-beta	8	H1	6	7	-1000000	173320	485678	30.463817500000005	156351	MIN wins vertically by dropping in column 7.	7	True
+Vertical threat	MIN	Minimax	8	H2	6	7	-1000000	508585	3531386	977.9840203000003	0	MIN wins vertically by dropping in column 7.	7	True
+Vertical threat	MIN	Alpha-beta	8	H2	6	7	-1000000	174305	603389	126.16005460000088	151445	MIN wins vertically by dropping in column 7.	7	True
+Diagonal threat	MAX	Minimax	8	H1	3	4	1000000	237059	1634103	99.52820899999642	0	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Diagonal threat	MAX	Alpha-beta	8	H1	3	4	1000000	7	14	0.0008377000012842473	6	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Diagonal threat	MAX	Minimax	8	H2	3	4	1000000	237059	1634103	414.0257316999996	0	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Diagonal threat	MAX	Alpha-beta	8	H2	3	4	1000000	7	14	0.0008812000014586374	6	MAX wins with an upward-right diagonal by dropping in column 4.	4	True
+Near-full draw	MIN	Minimax	8	H1	4	5	0	1	2	0.00026169999910052866	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+Near-full draw	MIN	Alpha-beta	8	H1	4	5	0	1	2	0.0004006000017398037	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+Near-full draw	MIN	Minimax	8	H2	4	5	0	1	2	0.00038920000224607065	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+Near-full draw	MIN	Alpha-beta	8	H2	4	5	0	1	2	0.0003218000019842293	0	MIN fills the only remaining cell in column 5; the game ends in a draw.	5	True
+
+COMPLETE: 48 rows; 24 matching algorithm pairs; expected column selected in 44/48 runs.
