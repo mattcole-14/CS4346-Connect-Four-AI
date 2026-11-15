@@ -1,0 +1,21 @@
+COMPLETE: 80/80 games
+{"computer": "mattdacat", "machine": "AMD64", "mode": "MEASURED_SEARCHES", "move_order": [3, 2, 4, 1, 5, 0, 6], "platform": "Windows-11-10.0.26200-SP0", "processor": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD", "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]", "schema": 1, "source_sha256": "7d97421125ab614b5bd90cf313af391967d5698f67099f24f7d82a8cce9eaa27"}
+All games start empty; MAX/X starts. Odd pairing games: MAX depth 8; even: MAX depth 4.
+Columns use 1-7. Final board JSON stores bottom row first; MAX=1, MIN=-1, empty=0.
+Repeated games are searched independently. Timing can vary; moves and outcomes are deterministic.
+Node counts exclude heuristic-internal work; cutoffs count bound-trigger events.
+Full log has one row per completed move, including an interrupted game's saved moves.
+
+Algorithm | Heuristic | Starter depth | Games | D8 wins | D4 wins | Draws | Avg moves
+Minimax | H1 | ALL | 20 | 10 | 10 | 0 | 35.000
+Minimax | H1 | 8 | 10 | 0 | 10 | 0 | 34.000
+Minimax | H1 | 4 | 10 | 10 | 0 | 0 | 36.000
+Minimax | H2 | ALL | 20 | 10 | 10 | 0 | 33.000
+Minimax | H2 | 8 | 10 | 10 | 0 | 0 | 33.000
+Minimax | H2 | 4 | 10 | 0 | 10 | 0 | 33.000
+Alpha-beta | H1 | ALL | 20 | 10 | 10 | 0 | 35.000
+Alpha-beta | H1 | 8 | 10 | 0 | 10 | 0 | 34.000
+Alpha-beta | H1 | 4 | 10 | 10 | 0 | 0 | 36.000
+Alpha-beta | H2 | ALL | 20 | 10 | 10 | 0 | 33.000
+Alpha-beta | H2 | 8 | 10 | 10 | 0 | 0 | 33.000
+Alpha-beta | H2 | 4 | 10 | 0 | 10 | 0 | 33.000

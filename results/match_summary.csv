@@ -1,0 +1,13 @@
+algorithm,heuristic,starting_depth,games,depth8_wins,depth4_wins,draws,average_game_length
+Minimax,H1,ALL,20,10,10,0,35.0
+Minimax,H1,8,10,0,10,0,34.0
+Minimax,H1,4,10,10,0,0,36.0
+Minimax,H2,ALL,20,10,10,0,33.0
+Minimax,H2,8,10,10,0,0,33.0
+Minimax,H2,4,10,0,10,0,33.0
+Alpha-beta,H1,ALL,20,10,10,0,35.0
+Alpha-beta,H1,8,10,0,10,0,34.0
+Alpha-beta,H1,4,10,10,0,0,36.0
+Alpha-beta,H2,ALL,20,10,10,0,33.0
+Alpha-beta,H2,8,10,10,0,0,33.0
+Alpha-beta,H2,4,10,0,10,0,33.0
